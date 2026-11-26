@@ -1,0 +1,77 @@
+{
+  "checkpoints": 114,
+  "accuracy_max_abs_diff": 0.003472222222222293,
+  "accuracy_exact": 106,
+  "logits_minus_window_mean_max": 1.0490417476916036e-06,
+  "crosscheck_logits": {
+    "n": 114,
+    "raw_max_abs": 3.231298562056395e-09,
+    "anchored_max_abs": 7.739852032617733e-07
+  },
+  "crosscheck_final_layer.4": {
+    "n": 114,
+    "raw_max_abs": 3.3306690738754696e-16,
+    "anchored_max_abs": 2.220446049250313e-16
+  },
+  "merged_vs_normalized": {
+    "n_trajectories": 18,
+    "mean_anchored": {
+      "merged": 0.6069521574777973,
+      "window_normalized": 0.5936953727414064
+    },
+    "mean_raw": {
+      "merged": 0.8068907734038069,
+      "window_normalized": 0.789234721786325
+    },
+    "max_abs_diff_anchored": 0.11938659207009683,
+    "opposite": {
+      "merged": 0.4444444444444444,
+      "window_normalized": 0.4444444444444444
+    },
+    "opposite_classification_agreement": 0.8888888888888888,
+    "anchored_direction_agreement": 0.9444444444444444,
+    "raw_direction_agreement": 0.8333333333333334
+  },
+  "windows": {
+    "mean_anchored_odi": {
+      "final_layer.0": 0.620788681825685,
+      "final_layer.1": 0.6339698834892039,
+      "final_layer.2": 0.6370206621915692,
+      "final_layer.3": 0.6459380531952731,
+      "final_layer.4": 0.6358001036844838
+    },
+    "mean_raw_odi": {
+      "final_layer.0": 0.8237770644463557,
+      "final_layer.1": 0.8140030258908231,
+      "final_layer.2": 0.8169136275700545,
+      "final_layer.3": 0.8358742290027561,
+      "final_layer.4": 0.8445496464072737
+    },
+    "anchored_norm_share_mean": {
+      "final_layer.0": 0.22055716575530884,
+      "final_layer.1": 0.18734034756607412,
+      "final_layer.2": 0.1945486398308146,
+      "final_layer.3": 0.20490499736073134,
+      "final_layer.4": 0.192648849487071
+    },
+    "anchored_norm_share_final_range": [
+      0.0743009231698572,
+      0.4497419005228088
+    ],
+    "opposite": {
+      "final_layer.0": 0.3333333333333333,
+      "final_layer.1": 0.6666666666666666,
+      "final_layer.2": 0.6666666666666666,
+      "final_layer.3": 0.5,
+      "final_layer.4": 0.3888888888888889
+    },
+    "anchored_direction_all_five_agree": 0.2222222222222222,
+    "anchored_direction_agree_with_merged": {
+      "final_layer.0": 0.6111111111111112,
+      "final_layer.1": 0.5555555555555556,
+      "final_layer.2": 0.4444444444444444,
+      "final_layer.3": 0.7222222222222222,
+      "final_layer.4": 0.8333333333333334
+    }
+  }
+}
